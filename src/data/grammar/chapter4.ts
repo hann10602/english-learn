@@ -1,0 +1,251 @@
+import type { GrammarChapter } from '../../types/grammar';
+import { q } from './helpers';
+
+export const chapter4: GrammarChapter = {
+  id: '4',
+  order: 4,
+  titleVi: 'Câu Bị Động & Lời Nói Gián Tiếp',
+  descriptionVi:
+    'Đây là hai phép biến đổi câu quan trọng nhất trong ngữ pháp tiếng Anh, đòi hỏi chuyển đổi đồng bộ giữa chủ ngữ, tân ngữ, thì động từ và các từ chỉ thời gian/nơi chốn.',
+  groups: [
+    {
+      id: '4.1',
+      chapterId: '4',
+      code: '4.1',
+      titleVi: 'Câu bị động (Passive Voice)',
+      titleEn: 'Passive Voice',
+      lessons: [
+        {
+          id: '4.1.1',
+          groupId: '4.1',
+          chapterId: '4',
+          code: '4.1.1',
+          titleVi: 'Nguyên tắc chuyển đổi & Bị động theo các thì',
+          titleEn: 'Passive Voice Rules & Tenses',
+          keywords: ['câu bị động', 'passive voice', 'be V3', 'by', 'with'],
+          blocks: [
+            {
+              type: 'paragraph',
+              text: 'Đưa tân ngữ chủ động lên làm chủ ngữ bị động, biến đổi động từ theo `be + V3/ed` và đưa chủ ngữ cũ ra sau `by` (có thể lược bỏ `by me/you/him/them/people/someone`; dùng `with` nếu tác nhân là vật chất/công cụ như *"filled with smoke"*). Trạng từ nơi chốn đứng **trước** `by + O`, thời gian đứng **sau** `by + O`, thể cách đứng giữa `be` và `V3/ed`.',
+            },
+            {
+              type: 'table',
+              headers: ['Thì / Động từ chủ động', 'Cấu trúc động từ bị động'],
+              rows: [
+                ['**Simple Present / Simple Past**', '`am / is / are / was / were + V3/ed`'],
+                ['**Present Continuous / Past Continuous**', '`am / is / are / was / were + being + V3/ed`'],
+                ['**Present Perfect / Past Perfect**', '`have / has / had + been + V3/ed`'],
+                ['**Modal Verbs** (`can, may, must, will, have to, used to...`)', '`modal + be + V3/ed`'],
+              ],
+            },
+          ],
+          exercises: [
+            q('4.1.1-q1', 'English', 'all over the world.', ['is spoken'], 'speak (hiện tại)'),
+            q('4.1.1-q2', 'This house', 'in 1995.', ['was built'], 'build (quá khứ)'),
+            q('4.1.1-q3', 'A new school', 'near my house right now.', ['is being built'], 'build (tiếp diễn)'),
+            q('4.1.1-q4', 'The report', '.', ['has already been finished'], 'already / finish'),
+            q('4.1.1-q5', 'This work must', 'before Friday.', ['be completed'], 'complete'),
+            q('4.1.1-q6', 'The room was filled', 'smoke.', ['with'], 'tác nhân vật chất'),
+            q('4.1.1-q7', 'The letter', 'by Lan yesterday.', ['was written'], 'write'),
+            q('4.1.1-q8', 'The bridge', 'when we arrived.', ['was being repaired'], 'repair'),
+            q('4.1.1-q9', 'All the tickets', 'sold out.', ['have been'], 'have been'),
+            q('4.1.1-q10', 'These rules should', 'carefully.', ['be followed'], 'follow'),
+          ],
+        },
+        {
+          id: '4.1.2',
+          groupId: '4.1',
+          chapterId: '4',
+          code: '4.1.2',
+          titleVi: '4 dạng bị động đặc biệt (Sai khiến, Giác quan, Ý kiến, Mệnh lệnh)',
+          titleEn: 'Special Passive Forms',
+          keywords: ['sai khiến', 'causative', 'giác quan', 'ý kiến', 'mệnh lệnh', 'let'],
+          blocks: [
+            {
+              type: 'ruleList',
+              ordered: true,
+              items: [
+                {
+                  label: 'Thể sai khiến (*Causative form*)',
+                  formula: 'S + have/get + O(vật) + V3/ed',
+                  text: '`S + have + O(người) + V(bare-inf) + O(vật)` → `S + have + O(vật) + V3/ed`; `S + get + O(người) + to-inf + O(vật)` → `S + get + O(vật) + V3/ed`.',
+                },
+                {
+                  label: 'Động từ giác quan (*Verbs of perception*: `see, watch, hear...`)',
+                  formula: 'S + be + V3/ed + to-inf / V-ing',
+                  text: '`S + V + O + V(bare-inf)/V-ing` → `S + be + V3/ed + to-inf / V-ing`.',
+                },
+                {
+                  label: 'Động từ ý kiến (*Verbs of opinion*: `say, think, believe, report, rumour...`)',
+                  text: 'Cách 1: `It + be + V1(V3/ed) + (that) + S2 + V2`. Cách 2: `S2 + be + V1(V3/ed) + to-inf` (cùng thì/tương lai) hoặc `+ to have + V3/ed` (`V2` xảy ra trước `V1`).',
+                },
+                {
+                  label: 'Câu mệnh lệnh',
+                  formula: 'Let + O + be + V3/ed + adjunct',
+                  text: '`V + O + adjunct` → `Let + O + be + V3/ed + adjunct`; `let sb do sth` → `be let/allowed + to-inf`.',
+                },
+              ],
+            },
+          ],
+          exercises: [
+            q('4.1.2-q1', 'I had my hair', 'yesterday.', ['cut'], 'cut'),
+            q('4.1.2-q2', 'She got her car', 'last week.', ['washed'], 'wash'),
+            q('4.1.2-q3', 'He was seen', 'the building.', ['to enter', 'entering'], 'enter'),
+            q('4.1.2-q4', 'It is', 'that the earth is round.', ['said', 'believed', 'thought'], 'say'),
+            q('4.1.2-q5', 'She is said', 'a talented pianist.', ['to be'], 'be'),
+            q('4.1.2-q6', 'He is believed', 'the country last year.', ['to have left'], 'leave (trước)'),
+            q('4.1.2-q7', '', 'the door be closed!', ['Let'], 'Mệnh lệnh bị động'),
+            q('4.1.2-q8', 'The children were allowed', 'outside.', ['to play'], 'play'),
+            q('4.1.2-q9', 'We had the roof', 'before the storm.', ['repaired'], 'repair'),
+            q('4.1.2-q10', 'They were heard', 'loudly in the next room.', ['to argue', 'arguing'], 'argue'),
+          ],
+        },
+      ],
+    },
+    {
+      id: '4.2',
+      chapterId: '4',
+      code: '4.2',
+      titleVi: 'Lời nói gián tiếp (Reported Speech)',
+      titleEn: 'Reported Speech',
+      lessons: [
+        {
+          id: '4.2.1',
+          groupId: '4.2',
+          chapterId: '4',
+          code: '4.2.1',
+          titleVi: 'Quy tắc lùi thì & Đổi từ chỉ thời gian, nơi chốn',
+          titleEn: 'Tense Backshift & Time/Place Shifts',
+          keywords: ['lời nói gián tiếp', 'reported speech', 'lùi thì', 'tense backshift', 'yesterday', 'tomorrow'],
+          blocks: [
+            {
+              type: 'paragraph',
+              text: 'Khi động từ tường thuật ở hiện tại (`say, have/has said, will say`), không lùi thì. Khi động từ tường thuật ở quá khứ (`said`), ta phải **lùi thì**, **đổi đại từ** và **đổi các từ chỉ thời gian, nơi chốn, chỉ định**:',
+            },
+            {
+              type: 'table',
+              caption: 'Bảng 1: Quy tắc lùi thì (Tense Backshift)',
+              headers: ['Trực tiếp', 'Gián tiếp'],
+              rows: [
+                ['Simple Present', 'Simple Past'],
+                ['Present Continuous', 'Past Continuous'],
+                ['Simple Past / Present Perfect', 'Past Perfect'],
+                ['Past Cont. / Perfect Cont.', 'Past Perfect Continuous'],
+                ['Simple Future (`will/shall`)', 'Future in the Past (`would/should`)'],
+                [
+                  '`must` / `must not` / `can` / `may`',
+                  '`had to (would have to)` / `was (were) not to` / `could (be able to)` / `might`',
+                ],
+              ],
+            },
+            {
+              type: 'table',
+              caption: 'Bảng 2: Chuyển đổi từ chỉ thời gian, nơi chốn, chỉ định',
+              headers: ['Trực tiếp', 'Gián tiếp'],
+              rows: [
+                ['`this` / `these`', '`that` / `those`'],
+                ['`here` / `now`', '`there` / `then`'],
+                ['`today` / `yesterday`', '`that day` / `the day before (the previous day)`'],
+                ['`tomorrow` / `ago`', '`the day after (the following day)` / `before`'],
+                ['`next week`', '`the week after (the following week)`'],
+              ],
+            },
+          ],
+          exercises: [
+            q('4.2.1-q1', 'He said, "I am busy." → He said he', 'busy.', ['was'], 'be'),
+            q('4.2.1-q2', 'She said, "I am reading." → She said she', 'reading.', ['was'], 'be'),
+            q('4.2.1-q3', 'Tom said, "I will call you." → Tom said he', 'call me.', ['would'], 'will'),
+            q('4.2.1-q4', 'Lan said, "I can swim." → Lan said she', 'swim.', ['could'], 'can'),
+            q('4.2.1-q5', 'He said, "I must go." → He said he', 'go.', ['had to'], 'must'),
+            q('4.2.1-q6', 'She said she would leave', '. ("tomorrow")', ['the following day', 'the day after'], 'tomorrow'),
+            q('4.2.1-q7', 'He said he had met her two days', '. ("ago")', ['before'], 'ago'),
+            q('4.2.1-q8', 'She said she lived', '. ("here")', ['there'], 'here'),
+            q('4.2.1-q9', 'He said he had finished', 'work. ("this")', ['that'], 'this'),
+            q('4.2.1-q10', 'Nam said, "I lost my key." → Nam said he', 'his key.', ['had lost'], 'lose'),
+          ],
+        },
+        {
+          id: '4.2.2',
+          groupId: '4.2',
+          chapterId: '4',
+          code: '4.2.2',
+          titleVi: 'Cách chuyển theo loại câu (Mệnh lệnh, Yes–No, Wh-, Cảm thán)',
+          titleEn: 'Reporting Commands, Questions & Exclamations',
+          keywords: ['câu mệnh lệnh', 'yes-no', 'wh-question', 'cảm thán', 'if', 'whether', 'to-inf'],
+          blocks: [
+            {
+              type: 'ruleList',
+              items: [
+                {
+                  label: 'Câu mệnh lệnh/yêu cầu',
+                  formula: 'order, command, tell, ask, request + O + (not) + to-inf',
+                  text: 'Chuyển động từ sang dạng `(not) + to-inf`.',
+                },
+                {
+                  label: 'Câu hỏi Yes–No',
+                  formula: 'ask, inquire, wonder, want to know + if / whether + S + V',
+                  text: 'Đưa về trật tự câu trần thuật.',
+                },
+                {
+                  label: 'Câu hỏi Wh-',
+                  text: 'Giữ nguyên từ để hỏi sau động từ tường thuật và đưa về trật tự câu trần thuật.',
+                },
+                {
+                  label: 'Câu cảm thán',
+                  text: 'Dùng `exclaim / say that...` và lùi thì tương ứng.',
+                },
+              ],
+            },
+          ],
+          exercises: [
+            q('4.2.2-q1', 'The teacher told us', 'quiet.', ['to keep'], 'keep'),
+            q('4.2.2-q2', 'She asked me', 'inside the room.', ['not to smoke'], 'not smoke'),
+            q('4.2.2-q3', 'He asked me', 'I liked coffee.', ['if', 'whether'], 'Yes-No'),
+            q('4.2.2-q4', 'She asked me where', '.', ['I lived'], 'I / live'),
+            q('4.2.2-q5', 'He wanted to know what', 'doing.', ['she was'], 'she / be'),
+            q('4.2.2-q6', 'Mom told me', 'my homework.', ['to do'], 'do'),
+            q('4.2.2-q7', 'The doctor advised him', 'too late.', ['not to stay up'], 'not stay up'),
+            q('4.2.2-q8', 'She wondered', 'the train had left.', ['whether', 'if'], 'Yes-No'),
+            q('4.2.2-q9', 'He asked me how old', '.', ['I was'], 'I / be'),
+            q('4.2.2-q10', 'She exclaimed that the dress', 'beautiful.', ['was'], 'be'),
+          ],
+        },
+        {
+          id: '4.2.3',
+          groupId: '4.2',
+          chapterId: '4',
+          code: '4.2.3',
+          titleVi: '5 trường hợp KHÔNG lùi thì',
+          titleEn: '5 Exceptions to Tense Backshift',
+          keywords: ['không lùi thì', 'chân lý', 'điều kiện loại 2', 'would', 'could', 'used to'],
+          blocks: [
+            {
+              type: 'callout',
+              variant: 'exception',
+              title: '5 trường hợp đặc biệt KHÔNG lùi thì (dù động từ tường thuật ở quá khứ)',
+              items: [
+                '(1) Có thời gian xác định trong quá khứ (*"was born in 1980"*).',
+                '(2) Câu điều kiện loại 2 và 3.',
+                '(3) Quá khứ giả định sau `wish, as if...`.',
+                '(4) Trong câu trực tiếp đã có `could, would, should, might, used to, ought to, would rather, had better`.',
+                '(5) Diễn tả một chân lý hoặc tình huống không đổi (*"The sun rises in the East"*).',
+              ],
+            },
+          ],
+          exercises: [
+            q('4.2.3-q1', 'The teacher said that the sun', 'in the East.', ['rises'], 'rise'),
+            q('4.2.3-q2', 'He said that he', 'born in 1980.', ['was'], 'be'),
+            q('4.2.3-q3', 'She said if she were rich, she', 'a villa.', ['would buy'], 'buy'),
+            q('4.2.3-q4', 'He said he wished he', 'more time.', ['had'], 'have'),
+            q('4.2.3-q5', 'She told me I', 'take a rest.', ['should'], 'should'),
+            q('4.2.3-q6', 'He said he', 'play football when he was young.', ['used to'], 'used to'),
+            q('4.2.3-q7', 'The scientist explained that water', 'at 0°C.', ['freezes'], 'freeze'),
+            q('4.2.3-q8', 'She said we', 'leave early.', ['had better'], 'had better'),
+            q('4.2.3-q9', 'He said that World War II', 'in 1945.', ['ended'], 'end'),
+            q('4.2.3-q10', 'She said she', 'stay at home than go out.', ['would rather'], 'would rather'),
+          ],
+        },
+      ],
+    },
+  ],
+};
